@@ -7,7 +7,7 @@
   "repository": "https://github.com/EXXIT404/syncplay.git",
   "uses": ["play stack"],
   "test": true,
-  "actions": [{ "id": "send", "label": "Send to Box", "target": "playlist" }],
+  "actions": [{ "id": "myAction", "label": "My custom action", "target": "track" }],
   "downloadSource": null,
   "importList": null,
   "radio": false,
