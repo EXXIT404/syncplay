@@ -7,16 +7,12 @@ export default {
 };
 
 export const actions = {
-    myAction: {
-        label: "My custom action",
-        target: "track",
+    async myAction({ settings, track }) {
+        console.log("My custom action triggered!");
+        console.log("Track:", track);
 
-        async run({trackIds}) {
-            console.log("Selected tracks:", trackIds);
-
-            return {
-                message: "Action completed!"
-            };
-        }
+        return {
+            message: "Action completed!"
+        };
     }
 };
