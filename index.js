@@ -1,9 +1,9 @@
 export default {
-    async test({settings}) {
+    async test({ settings }) {
         return {
             message: "Plugin connected!"
         };
-    },
+    }
 };
 
 export const actions = {
