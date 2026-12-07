@@ -7,7 +7,7 @@ export default {
 };
 
 export const actions = {
-    async myAction({ settings, track }) {
+    async myAction({ track }) {
         console.log("My custom action triggered!");
         console.log("Track:", track);
 
