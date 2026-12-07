@@ -2,7 +2,7 @@
   "id": "syncplay",
   "name": "syncplay",
   "version": "1.0.0",
-  "api": "1",
+  "api": 1,
   "description": "syncs playing music with friends",
   "repository": "https://github.com/EXXIT404/syncplay.git",
   "uses": ["play stack"],
