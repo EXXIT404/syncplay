@@ -6,12 +6,17 @@ export default {
     },
 
     actions: {
-        async myAction({ settings, track }) {
-            console.log(track);
+        myAction: {
+            label: "My custom action",
+            target: "track",
 
-            return {
-                message: "Action completed!"
-            };
+            async run({ trackIds }) {
+                console.log("Selected tracks:", trackIds);
+
+                return {
+                    message: "Action completed!"
+                };
+            }
         }
     }
 };
