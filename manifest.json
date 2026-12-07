@@ -5,6 +5,11 @@
   "api": "1",
   "description": "syncs playing music with friends",
   "repository": "https://github.com/EXXIT404/syncplay.git",
-  "main": "index.js",
-  "private": true
+  "uses": ["play stack"],
+  "test": true,
+  "downloadSource": null,
+  "importList": null,
+  "radio": false,
+  "schedule": null,
+  "apiAccess": false
 }
